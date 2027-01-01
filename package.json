@@ -13,8 +13,8 @@
     "test:image": "sh tests/image.test.sh"
   },
   "devDependencies": {
-    "@types/node": "24.19.1",
-    "railway": "3.13.0",
-    "typescript": "7.0.2"
+    "@types/node": "24.19.5",
+    "railway": "3.26.0",
+    "typescript": "7.1.2"
   }
 }
